@@ -1,0 +1,624 @@
+[gd_scene format=3 uid="uid://u4wkjj5cni4"]
+
+[ext_resource type="Script" uid="uid://dm1orur1q7cil" path="res://scripts/desktop.gd" id="1_desktop"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="3_theme"]
+[ext_resource type="Texture2D" uid="uid://fyet6ctf04ot" path="res://assets/ui/handBook.png" id="4_vxgxr"]
+[ext_resource type="Texture2D" uid="uid://biwkgsoresob8" path="res://assets/ui/power.png" id="5_power"]
+[ext_resource type="Texture2D" uid="uid://bj1vgt6otn20u" path="res://assets/ui/shift_planner.png" id="6_3liqb"]
+[ext_resource type="Texture2D" uid="uid://c56qirjoajd53" path="res://assets/ui/mail.png" id="7_wbccy"]
+[ext_resource type="PackedScene" uid="uid://dhlv88jpa1dxb" path="res://scenes/app_window.tscn" id="7_window"]
+[ext_resource type="PackedScene" uid="uid://coqe5ee8akboe" path="res://scenes/login_screen.tscn" id="8_login"]
+[ext_resource type="Texture2D" uid="uid://bwqmah5tp87j3" path="res://assets/ui/notepad.png" id="9_0542q"]
+[ext_resource type="Texture2D" uid="uid://mf820y0jqoay" path="res://assets/ui/attendance.png" id="9_iamu6"]
+[ext_resource type="PackedScene" uid="uid://bjvbiaugxt3o0" path="res://scenes/day_ritual.tscn" id="9_ritual"]
+[ext_resource type="Texture2D" uid="uid://clt3pek2lykuf" path="res://assets/ui/music.png" id="10_3erbe"]
+[ext_resource type="PackedScene" path="res://scenes/crt_overlay.tscn" id="holloway_fx"]
+[ext_resource type="Texture2D" uid="uid://fdqn1o7v8owi" path="res://assets/ui/cloud.png" id="usr_cloud"]
+[ext_resource type="Texture2D" uid="uid://bf0f6ls64x8ht" path="res://assets/ui/mine_sweep.png" id="usr_mines"]
+[ext_resource type="Texture2D" uid="uid://bntex38pwoe3i" path="res://assets/ui/personnaldb.png" id="usr_personnel"]
+[ext_resource type="Texture2D" uid="uid://i1o7u08moe5y" path="res://assets/ui/settings.png" id="usr_settings"]
+[ext_resource type="Texture2D" path="res://assets/wallpaper/user_wallpaper.png" id="usr_wallpaper"]
+[ext_resource type="Texture2D" uid="uid://bux6o0aw56p2f" path="res://assets/ui/shiftlog.png" id="usr_worklog"]
+
+[node name="Desktop" type="Control" unique_id=1775381890]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_theme")
+script = ExtResource("1_desktop")
+
+[node name="Wallpaper" type="TextureRect" parent="." unique_id=1571454394]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("usr_wallpaper")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="DesktopIcons" type="GridContainer" parent="." unique_id=116683683]
+layout_mode = 1
+offset_left = 8.0
+offset_top = 9.0
+offset_right = 230.0
+offset_bottom = 490.0
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="Icon_handbook" type="Control" parent="DesktopIcons" unique_id=522679258]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_handbook" unique_id=1122740345]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_handbook" unique_id=103725108]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("4_vxgxr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_handbook" unique_id=1656316458]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Handbook"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_handbook" unique_id=410138458]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_planner" type="Control" parent="DesktopIcons" unique_id=810458134]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_planner" unique_id=1354328950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_planner" unique_id=1631808917]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("6_3liqb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_planner" unique_id=203716720]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Shift Planner"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_planner" unique_id=904188102]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_mail" type="Control" parent="DesktopIcons" unique_id=1450977005]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_mail" unique_id=618532181]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_mail" unique_id=825651534]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("7_wbccy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_mail" unique_id=142331553]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Internal Mail"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_mail" unique_id=1205053099]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_personnel" type="Control" parent="DesktopIcons" unique_id=327270544]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_personnel" unique_id=2054321632]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_personnel" unique_id=473277772]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("usr_personnel")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_personnel" unique_id=1970956570]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Personnel DB"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_personnel" unique_id=573052801]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_worklog" type="Control" parent="DesktopIcons" unique_id=447557676]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_worklog" unique_id=1619651838]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_worklog" unique_id=858005198]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("usr_worklog")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_worklog" unique_id=111567467]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Activity Records"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_worklog" unique_id=596642338]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_attendance" type="Control" parent="DesktopIcons" unique_id=1943384364]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_attendance" unique_id=1079522104]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_attendance" unique_id=176739642]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("9_iamu6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_attendance" unique_id=243669918]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Attendance"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_attendance" unique_id=181336147]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_notepad" type="Control" parent="DesktopIcons" unique_id=928827082]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_notepad" unique_id=677579929]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_notepad" unique_id=577034304]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("9_0542q")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_notepad" unique_id=515932146]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Notepad"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_notepad" unique_id=427842556]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_music" type="Control" parent="DesktopIcons" unique_id=1348852328]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_music" unique_id=1389378345]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_music" unique_id=1987177765]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("10_3erbe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_music" unique_id=1238702353]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_music" unique_id=1475930980]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon_mines" type="Control" parent="DesktopIcons" unique_id=1672577902]
+custom_minimum_size = Vector2(106, 88)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Launch" type="Button" parent="DesktopIcons/Icon_mines" unique_id=1605243392]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="AppImage" type="TextureRect" parent="DesktopIcons/Icon_mines" unique_id=2093932253]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 78.0
+offset_bottom = 54.0
+mouse_filter = 2
+texture = ExtResource("usr_mines")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="DesktopIcons/Icon_mines" unique_id=1016132523]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 0
+offset_top = 56.0
+offset_right = 106.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.09, 0.16, 1)
+theme_override_constants/outline_size = 3
+text = "Minesweeper"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Badge" type="Label" parent="DesktopIcons/Icon_mines" unique_id=2108080793]
+visible = false
+layout_mode = 0
+offset_left = 82.0
+offset_right = 105.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(0.97, 0.28, 0.39, 1)
+theme_override_font_sizes/font_size = 17
+text = "●"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WindowArea" type="Control" parent="." unique_id=777388182]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -44.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="EditorPreviewWindow" parent="WindowArea" unique_id=1908896775 instance=ExtResource("7_window")]
+layout_mode = 0
+offset_left = 195.0
+offset_top = 95.0
+offset_right = 845.0
+offset_bottom = 550.0
+
+[node name="TaskbarLayer" type="CanvasLayer" parent="." unique_id=1986346480]
+layer = 2
+
+[node name="Taskbar" type="PanelContainer" parent="TaskbarLayer" unique_id=1540476981]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -44.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_theme")
+
+[node name="Padding" type="MarginContainer" parent="TaskbarLayer/Taskbar" unique_id=1600431485]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="Bar" type="HBoxContainer" parent="TaskbarLayer/Taskbar/Padding" unique_id=1955115326]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Power" type="Button" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=70040952]
+custom_minimum_size = Vector2(35, 0)
+layout_mode = 2
+icon = ExtResource("5_power")
+expand_icon = true
+
+[node name="Settings" type="Button" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=1438805568]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+icon = ExtResource("usr_settings")
+expand_icon = true
+
+[node name="Divider" type="VSeparator" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=226547322]
+layout_mode = 2
+
+[node name="RunningApps" type="HBoxContainer" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=232930575]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Spacer" type="Control" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=1980253807]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="WeatherIcon" type="TextureRect" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=1470780132]
+custom_minimum_size = Vector2(21, 21)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("usr_cloud")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Weather" type="Label" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=654975037]
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "CLOUDY
+16 C"
+
+[node name="Clock" type="Label" parent="TaskbarLayer/Taskbar/Padding/Bar" unique_id=477949534]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "15:34  
+11/09  "
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="LoginLayer" type="CanvasLayer" parent="." unique_id=1452406918]
+layer = 5
+visible = false
+
+[node name="LoginScreen" parent="LoginLayer" unique_id=429489732 instance=ExtResource("8_login")]
+
+[node name="RitualLayer" type="CanvasLayer" parent="." unique_id=102310470]
+layer = 6
+
+[node name="DayRitual" parent="RitualLayer" unique_id=1161068066 instance=ExtResource("9_ritual")]
+visible = false
+
+[node name="CRTOverlay" parent="." unique_id=2119295363 instance=ExtResource("holloway_fx")]

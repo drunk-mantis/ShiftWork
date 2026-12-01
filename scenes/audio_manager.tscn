@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c2f8he0ngs05g"]
+
+[ext_resource type="Script" uid="uid://bvn4lxuaibc0o" path="res://scripts/audio_manager.gd" id="1_audio"]
+[ext_resource type="AudioStream" uid="uid://85cdsy2ald7r" path="res://assets/sound/ambia.mp3" id="2_liach"]
+[ext_resource type="AudioStream" uid="uid://2kjgjtuprg17" path="res://assets/sound/ui/mouse_click.mp3" id="3_3asnw"]
+[ext_resource type="AudioStream" uid="uid://cgbb800oepqxh" path="res://assets/sound/ui/login.mp3" id="4_ic5jq"]
+[ext_resource type="AudioStream" uid="uid://dq434i5mt3m7y" path="res://assets/sound/ui/mail_noti.mp3" id="4_if78k"]
+[ext_resource type="AudioStream" uid="uid://cfxlwu4wssnbc" path="res://assets/sound/ui/success.mp3" id="5_if78k"]
+[ext_resource type="AudioStream" uid="uid://d0o1eb7c8lrl4" path="res://assets/sound/ui/reject.mp3" id="6_8igv3"]
+[ext_resource type="AudioStream" uid="uid://barw8nha3vmno" path="res://assets/sound/ui/typing-with-keyboard.mp3" id="7_2y2jw"]
+[ext_resource type="AudioStream" uid="uid://8xcek2onohu8" path="res://assets/sound/ui/mine_slick.mp3" id="8_2y5yn"]
+[ext_resource type="AudioStream" uid="uid://bfeq6nr5nhhc" path="res://assets/sound/ui/tab.mp3" id="9_2y2jw"]
+[ext_resource type="AudioStream" uid="uid://dpjllusqsd2yn" path="res://assets/sound/ui/boom.mp3" id="10_cuol6"]
+[ext_resource type="AudioStream" uid="uid://bfgtoynh4mqhp" path="res://assets/sound/ui/flag.mp3" id="11_2y5yn"]
+[ext_resource type="AudioStream" uid="uid://bh3pracwvshpb" path="res://assets/sound/ui/mine_win.mp3" id="11_m1k83"]
+
+[node name="AudioManager" type="Node" unique_id=1134099929]
+script = ExtResource("1_audio")
+office_loop = ExtResource("2_liach")
+click_sound = ExtResource("3_3asnw")
+mail_sound = ExtResource("4_if78k")
+login_sound = ExtResource("4_ic5jq")
+schedule_ok_sound = ExtResource("5_if78k")
+schedule_fail_sound = ExtResource("6_8igv3")
+typing_sound = ExtResource("7_2y2jw")
+tab_sound = ExtResource("9_2y2jw")
+mine_reveal_sound = ExtResource("8_2y5yn")
+mine_flag_sound = ExtResource("11_2y5yn")
+mine_explode_sound = ExtResource("10_cuol6")
+mine_win_sound = ExtResource("11_m1k83")
+
+[node name="OfficeAmbience" type="AudioStreamPlayer" parent="." unique_id=1172334918]
+autoplay = true
+
+[node name="EventAmbience" type="AudioStreamPlayer" parent="." unique_id=410402946]
+
+[node name="OneShots" type="Node" parent="." unique_id=1493912655]

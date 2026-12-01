@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://wfrg2k007d8c"]
+
+[ext_resource type="Script" uid="uid://ppf5qxb58p8w" path="res://scripts/employee_pool.gd" id="1"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="2_theme"]
+[ext_resource type="Script" uid="uid://b445bag4pr016" path="res://scripts/drop_surface.gd" id="3_scroll"]
+
+[node name="EmployeePool" type="PanelContainer" unique_id=1819173345]
+custom_minimum_size = Vector2(230, 0)
+size_flags_vertical = 3
+theme = ExtResource("2_theme")
+script = ExtResource("1")
+
+[node name="Padding" type="MarginContainer" parent="." unique_id=22961198]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 9
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 9
+theme_override_constants/margin_bottom = 8
+
+[node name="Content" type="VBoxContainer" parent="Padding" unique_id=1120650299]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Heading" type="Label" parent="Padding/Content" unique_id=1770153392]
+layout_mode = 2
+text = "PERSONNEL"
+
+[node name="Divider" type="HSeparator" parent="Padding/Content" unique_id=541468824]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="CardsScroll" type="Control" parent="Padding/Content" unique_id=1681500453]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+script = ExtResource("3_scroll")
+
+[node name="Cards" type="GridContainer" parent="Padding/Content/CardsScroll" unique_id=263181821]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 3
+columns = 2
+
+[node name="EditorHint" type="Label" parent="Padding/Content/CardsScroll/Cards" unique_id=1545843219]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.39, 0.46, 0.56, 1)
+text = "[Cards appear when playing]"
+autowrap_mode = 3
+
+[node name="Hint" type="Label" parent="Padding/Content" unique_id=979875296]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.3019608, 0.42745098, 0.67058825)
+theme_override_font_sizes/font_size = 10
+text = "Drag to deploy
+Double-click for details."
+autowrap_mode = 3

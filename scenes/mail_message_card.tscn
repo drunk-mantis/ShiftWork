@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cpqj6qn7kfetb"]
+
+[sub_resource type="StyleBoxFlat" id="MessagePaper"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.46, 0.57, 0.7, 1)
+
+[node name="MailMessageCard" type="PanelContainer" unique_id=1738226213]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("MessagePaper")
+
+[node name="Padding" type="MarginContainer" parent="." unique_id=1013210095]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 11
+
+[node name="Content" type="VBoxContainer" parent="Padding" unique_id=408060895]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 7
+
+[node name="Header" type="HBoxContainer" parent="Padding/Content" unique_id=1965463256]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="Sender" type="Label" parent="Padding/Content/Header" unique_id=1725295944]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 12
+text = "FROM: Personnel Office"
+
+[node name="Direction" type="Label" parent="Padding/Content/Header" unique_id=462088348]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "RECEIVED"
+
+[node name="Recipient" type="Label" parent="Padding/Content" unique_id=924833075]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "TO: YOUR ACCOUNT"
+
+[node name="HeaderRule" type="HSeparator" parent="Padding/Content" unique_id=485700354]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Message" type="RichTextLabel" parent="Padding/Content" unique_id=1532961522]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/line_separation = 1
+theme_override_constants/table_h_separation = 4
+theme_override_font_sizes/normal_font_size = 12
+text = "Message body.
+mail_content.gd."
+fit_content = true
+scroll_active = false

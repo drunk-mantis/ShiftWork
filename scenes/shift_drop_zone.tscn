@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bbhxy1rhxq84v"]
+
+[ext_resource type="Script" uid="uid://boocvoevyqv8k" path="res://scripts/shift_drop_zone.gd" id="1_drop"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="2_theme"]
+[ext_resource type="Script" uid="uid://b445bag4pr016" path="res://scripts/drop_surface.gd" id="3_scroll"]
+
+[node name="ShiftDropZone" type="PanelContainer" unique_id=1676469030]
+custom_minimum_size = Vector2(0, 105)
+size_flags_vertical = 3
+theme = ExtResource("2_theme")
+script = ExtResource("1_drop")
+
+[node name="Padding" type="MarginContainer" parent="." unique_id=153989981]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 9
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 9
+theme_override_constants/margin_bottom = 7
+
+[node name="Content" type="VBoxContainer" parent="Padding" unique_id=1701468835]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Padding/Content" unique_id=1128030791]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ShiftTitle" type="Label" parent="Padding/Content/Header" unique_id=594282666]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "DAY / CON02"
+
+[node name="Coverage" type="Label" parent="Padding/Content/Header" unique_id=463792425]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "0 / 2 COVERED"
+horizontal_alignment = 2
+
+[node name="CardsScroll" type="Control" parent="Padding/Content" unique_id=689567467]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+script = ExtResource("3_scroll")
+
+[node name="Cards" type="HFlowContainer" parent="Padding/Content/CardsScroll" unique_id=12950943]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_constants/h_separation = 3
+theme_override_constants/v_separation = 2
+
+[node name="EditorHint" type="Label" parent="Padding/Content/CardsScroll/Cards" unique_id=1581915902]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.43, 0.55, 0.67, 1)
+text = "Drop an employee ID card here"

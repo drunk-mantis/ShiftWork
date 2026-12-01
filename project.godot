@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SHIFT WORK."
+config/description="Holloway OS"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.7")
+config/icon="uid://b35f5nf10n4ah"
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+MusicManager="*res://scripts/music_manager.gd"
+AudioManager="*res://scenes/audio_manager.tscn"
+StoryMailManager="*res://scripts/story_mail_manager.gd"
+
+[display]
+
+window/size/viewport_width=1024
+window/size/viewport_height=768
+window/size/window_width_override=1024
+window/size/window_height_override=768
+window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom_font="uid://tt3wgn2ig2w1"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_s3tc_bptc=true
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.63, 0.73, 0.85, 1)

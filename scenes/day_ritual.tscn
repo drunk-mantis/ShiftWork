@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bjvbiaugxt3o0"]
+
+[ext_resource type="Script" uid="uid://b1pcuyahl6rhn" path="res://scripts/day_ritual.gd" id="1_script"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="2_theme"]
+
+[node name="DayRitual" type="Control" unique_id=579978515]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Curtain" type="ColorRect" parent="." unique_id=2089363845]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.015, 0.025, 0.047, 1)
+
+[node name="CurtainCenter" type="CenterContainer" parent="Curtain" unique_id=722098469]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="CurtainContent" type="VBoxContainer" parent="Curtain/CurtainCenter" unique_id=1195404253]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="DayTitle" type="Label" parent="Curtain/CurtainCenter/CurtainContent" unique_id=2045274226]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 36
+text = "DAY 08"
+horizontal_alignment = 1
+
+[node name="DaySub" type="Label" parent="Curtain/CurtainCenter/CurtainContent" unique_id=168389300]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.75, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "A new workday awaits."
+horizontal_alignment = 1
+
+[node name="ClockInButton" type="Button" parent="Curtain/CurtainCenter/CurtainContent" unique_id=710972531]
+custom_minimum_size = Vector2(210, 42)
+layout_mode = 2
+text = "CLOCK IN"

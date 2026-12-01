@@ -1,0 +1,43 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/note_paper.gd" id="1_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_paper"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.65, 0.72, 0.79, 1)
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+
+[node name="NotePaper" type="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 5
+script = ExtResource("1_script")
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 2
+text = "MY PRIVATE NOTE / LOCAL ONLY"
+
+[node name="Paper" type="TextEdit" parent="."]
+custom_minimum_size = Vector2(0, 126)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.12, 0.19, 0.27, 1)
+theme_override_colors/font_placeholder_color = Color(0.42, 0.49, 0.57, 1)
+theme_override_font_sizes/font_size = 12
+theme_override_styles/normal = SubResource("StyleBoxFlat_paper")
+theme_override_styles/focus = SubResource("StyleBoxFlat_paper")
+placeholder_text = "Write a note about this employee..."
+
+[node name="Counter" type="Label" parent="."]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.49, 0.57, 1)
+theme_override_font_sizes/font_size = 10
+text = "0 / 120 characters"
+horizontal_alignment = 2

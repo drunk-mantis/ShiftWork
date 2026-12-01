@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://coqe5ee8akboe"]
+
+[ext_resource type="Script" uid="uid://cibqmtivy00sr" path="res://scripts/login_screen.gd" id="1_login"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0542q"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 14
+border_width_right = 14
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[node name="LoginScreen" type="Control" unique_id=1029671283]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_login")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=671295408]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.098, 0.161, 0.251, 1)
+
+[node name="LoginPanel" type="PanelContainer" parent="." unique_id=1921267306]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -148.0
+offset_right = 230.0
+offset_bottom = 148.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Padding" type="MarginContainer" parent="LoginPanel" unique_id=734042961]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 22
+
+[node name="Contents" type="VBoxContainer" parent="LoginPanel/Padding" unique_id=375172564]
+layout_mode = 2
+theme_override_constants/separation = 13
+
+[node name="Brand" type="Label" parent="LoginPanel/Padding/Contents" unique_id=237558880]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "HOLLOWAY OS"
+horizontal_alignment = 1
+
+[node name="Department" type="Label" parent="LoginPanel/Padding/Contents" unique_id=934413681]
+layout_mode = 2
+text = "PERSONNEL WORKSTATION LOGIN"
+horizontal_alignment = 1
+
+[node name="Prompt" type="Label" parent="LoginPanel/Padding/Contents" unique_id=1830235724]
+layout_mode = 2
+text = "Enter your username to begin."
+horizontal_alignment = 1
+
+[node name="Username" type="LineEdit" parent="LoginPanel/Padding/Contents" unique_id=1720369898]
+custom_minimum_size = Vector2(340, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_0542q")
+placeholder_text = "  Username"
+max_length = 28
+
+[node name="LoginButton" type="Button" parent="LoginPanel/Padding/Contents" unique_id=1127166616]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "LOG IN"
+
+[node name="Control" type="Control" parent="LoginPanel/Padding/Contents" unique_id=212953791]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Feedback" type="Label" parent="LoginPanel/Padding/Contents" unique_id=2009091498]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.3019608, 0.42745098, 0.67058825)
+theme_override_constants/shadow_offset_x = 3
+theme_override_font_sizes/font_size = 11
+text = "\"Per Silentium, Veritas.\""
+horizontal_alignment = 1
+autowrap_mode = 3

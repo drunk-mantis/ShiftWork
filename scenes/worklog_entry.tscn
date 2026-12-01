@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://resources/blue_gray_theme.tres" id="1_theme"]
+
+[node name="WorklogEntry" type="Button"]
+custom_minimum_size = Vector2(0, 62)
+size_flags_horizontal = 3
+theme = ExtResource("1_theme")
+text = "06:14  /  DAY\nROUTINE INSPECTION\nVincent G.  •  VERIFIED"
+alignment = 0
+theme_override_font_sizes/font_size = 10
+clip_text = true

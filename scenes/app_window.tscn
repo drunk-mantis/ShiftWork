@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dhlv88jpa1dxb"]
+
+[ext_resource type="Script" uid="uid://d15jpnlyiubed" path="res://scripts/app_window.gd" id="1_window"]
+[ext_resource type="Theme" uid="uid://cdfabyq7geu3s" path="res://resources/blue_gray_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blue_title"]
+bg_color = Color(0.19, 0.35, 0.81, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.11, 0.21, 0.42, 1)
+
+[node name="AppWindow" type="PanelContainer" unique_id=1148347319]
+offset_right = 650.0
+offset_bottom = 460.0
+theme = ExtResource("2_theme")
+script = ExtResource("1_window")
+
+[node name="Stack" type="VBoxContainer" parent="." unique_id=1392951315]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TitlePanel" type="PanelContainer" parent="Stack" unique_id=2008143627]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_blue_title")
+
+[node name="TitleBar" type="HBoxContainer" parent="Stack/TitlePanel" unique_id=2041153888]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Stack/TitlePanel/TitleBar" unique_id=51621441]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "◆  Application — Holloway Institute"
+vertical_alignment = 1
+
+[node name="Minimize" type="Button" parent="Stack/TitlePanel/TitleBar" unique_id=922924597]
+custom_minimum_size = Vector2(33, 26)
+layout_mode = 2
+text = "_"
+
+[node name="Maximize" type="Button" parent="Stack/TitlePanel/TitleBar" unique_id=1152785731]
+custom_minimum_size = Vector2(33, 26)
+layout_mode = 2
+text = "□"
+
+[node name="Close" type="Button" parent="Stack/TitlePanel/TitleBar" unique_id=1232734218]
+custom_minimum_size = Vector2(33, 26)
+layout_mode = 2
+text = "×"
+
+[node name="MenuPanel" type="PanelContainer" parent="Stack" unique_id=946170878]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="MenuText" type="Label" parent="Stack/MenuPanel" unique_id=171952650]
+layout_mode = 2
+text = "   File    Edit    View    Personnel    Help"
+
+[node name="Body" type="Control" parent="Stack" unique_id=1242852636]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BodyBackground" type="ColorRect" parent="Stack/Body" unique_id=1983354322]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.9, 0.93, 0.97, 1)
+
+[node name="EditorPlaceholder" type="Label" parent="Stack/Body" unique_id=1375957778]
+layout_mode = 0
+text = "    Application apps/*.tscn file to edit its layout."
