@@ -1,11 +1,14 @@
 # ShiftWork
 made an OS!
 
-SHIFT WORK — Limited Personal Use License
-Copyright © 2026 Tokaku.
+# Copyright Notice
 
-You may download, run, and modify the original SHIFT WORK code and content solely for your own private, non-commercial use. Except as permitted by applicable law or GitHub’s Terms of Service, you may not redistribute or republish that code or content, in whole or in part, whether modified or unmodified, or use it commercially without prior written permission.
+Copyright © 2026 Tokaku. All rights reserved.
 
-Third-party materials are not covered by this license and remain subject to their own terms. See THIRD_PARTY_NOTICES.md.
+SHIFT WORK is provided for viewing and personal, non-commercial gameplay only.
 
-All other rights reserved.
+The original source code, artwork, characters, narrative, dialogue, and other original materials may not be reused, modified, redistributed, or commercially exploited without prior written permission from the copyright holder, except as permitted by applicable law and GitHub's Terms of Service.
+
+Third-party assets, libraries, fonts, and audio remain subject to their respective licenses.
+
+This project is not open-source software.
